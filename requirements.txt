@@ -1,0 +1,6 @@
+torch
+torchvision
+networkx>=3.2
+numpy
+scipy
+scikit-learn
